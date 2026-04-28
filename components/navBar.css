@@ -1,0 +1,22 @@
+
+nav{
+    display: flex;
+    background-color: black;
+    padding: 30px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+a{
+    
+    color: white;
+}
+.footer {
+  width: 100%;
+  padding: 15px;
+  background-color: #222;
+  color: white;
+  text-align: center;
+  position: fixed;
+  bottom: 0;
+}
